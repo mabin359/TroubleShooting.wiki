@@ -29,3 +29,5 @@ Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase
 ```
 Dism.exe /online /Cleanup-Image /SPSuperseded
 ```
+
+Reference: https://technet.microsoft.com/en-us/library/dn251565.aspx
