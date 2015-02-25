@@ -14,11 +14,13 @@ Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore
 ```
 
 ### WinSxS 클린업
+이 명령줄은 매달 자동실행되도록 기본스케줄링 되어있는 것 같습니다.
 ```
 Dism.exe /online /Cleanup-Image /StartComponentCleanup 
 ```
 
-### WinSxS 클린업 (더 많은 백업컴포넌트 제거)
+### WinSxS 클린업 (더 많은 백업파일 제거)
+클린 설치급으로 대부분의 백업파일이 제거되는 것 같습니다.
 ```
 Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase
 ```
