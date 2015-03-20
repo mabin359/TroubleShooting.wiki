@@ -9,3 +9,5 @@ start re-exec
 ```
 
 1회성이긴 하지만 메모리를 몇 GB를 점유하고 있더라도 4MB 정도로 점유량이 낮아집니다.
+
+출처: https://bugs.launchpad.net/ubuntu/+source/upstart/+bug/1321204
